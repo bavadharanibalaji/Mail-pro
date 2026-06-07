@@ -11,6 +11,10 @@ const app = express();
 app.use(cors());
 app.use(express.json());
 
+app.get("/", (req, res)=>{
+    res.send("Backend send successfully!")
+})
+
 app.use("/api/mails", mailRoutes);
 
 const PORT = process.env.PORT || 5000;
