@@ -18,7 +18,7 @@ export default function MailForm() {
       setSubject("");
       setBody("");
       setRecipients("");
-    } catch (error) {
+    } catch {
       alert("Error sending mail");
     }
   };
