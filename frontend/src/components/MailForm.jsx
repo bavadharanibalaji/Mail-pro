@@ -9,7 +9,7 @@ export default function MailForm() {
   const handleSubmit = async (e) => {
     e.preventDefault();
     try {
-      await axios.post("https://mail-pro-1.onrender.com", {
+      await axios.post("http://localhost:5000/api/mails", {
         subject,
         body,
         recipients: recipients.split(","),
@@ -25,7 +25,7 @@ export default function MailForm() {
 
   return (
     <form onSubmit={handleSubmit} className="bg-white p-6 rounded shadow-md w-96">
-      <h2 className="text-xl font-bold mb-4">Send Bulk Mail</h2>
+      <h2 className="text-xl font-bold mb-4">Send Mail</h2>
       <input
         type="text"
         placeholder="Subject"
