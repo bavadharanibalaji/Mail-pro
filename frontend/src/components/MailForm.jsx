@@ -9,7 +9,7 @@ export default function MailForm() {
   const handleSubmit = async (e) => {
     e.preventDefault();
     try {
-      await axios.post("http://localhost:5000/api/mails", {
+      await axios.post("https://mail-pro-1.onrender.com", {
         subject,
         body,
         recipients: recipients.split(","),
